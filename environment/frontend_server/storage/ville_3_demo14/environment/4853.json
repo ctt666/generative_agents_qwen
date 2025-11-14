@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 75,
+        "y": 14,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udeb6\u2642\ufe0f",
+      "description": "walking home while checking the Valentine's Day party grocery list at Hobbs Cafe @ the Ville:Isabella Rodriguez's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 55,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83d\udecf\ufe0f",
+      "description": "academic research at the dormitory @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:desk",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 131,
+        "y": 46,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83c\udfe0",
+      "description": "reviewing research paper on gentrification in low-income communities at home @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 20:18:50"
+  }
+}

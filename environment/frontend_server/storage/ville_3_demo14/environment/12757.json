@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 78,
+        "y": 21,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udd27\ud83e\ude91\ud83d\udca1",
+      "description": "set up the venue (adjust tables, signage, lighting) at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 78,
+        "y": 19,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfae\ud83d\udccd",
+      "description": "Conducting Twitch live stream promotion for the party at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 83,
+        "y": 26,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfb6\ud83d\udccb",
+      "description": "testing music playlists and distributing invitations with Isabella and Maria at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:piano",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 18:16:10"
+  }
+}

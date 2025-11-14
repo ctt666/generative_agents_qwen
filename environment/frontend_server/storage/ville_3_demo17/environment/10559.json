@@ -1,0 +1,55 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 76,
+        "y": 19,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": "Isabella Rodriguez chat with Maria Lopez, Conversing about the Valentine's Day party plans, Isabella and Maria confirm Maria's responsibilities including seating arrangements, latte recipe testing at 3 PM, playlist checks, and Klaus's quantum game setup, particularly ensuring \"Cupid\u2019s Capacitor\" is prioritized. @ <persona> Maria Lopez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Maria, I'm so glad you're here! I just wanted to confirm our plan for the Valentine's Day party later. Are you still able to help with the seating arrangement and testing the latte recipe at 3 PM? Klaus has the projector set up for the quantum game, but I'd love your eye for details too."
+        ],
+        [
+          "Maria Lopez",
+          "Isabella, absolutely! I'll be there at 3 PM sharp to handle the seating, test the latte, and double-check the playlist. Klaus and I already synced on the physics games\u2014I\u2019ll make sure 'Cupid\u2019s Capacitor' is front and center. Don\u2019t worry, everything\u2019ll be perfect!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 75,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": "Isabella Rodriguez chat with Maria Lopez, Conversing about the Valentine's Day party plans, Isabella and Maria confirm Maria's responsibilities including seating arrangements, latte recipe testing at 3 PM, playlist checks, and Klaus's quantum game setup, particularly ensuring \"Cupid\u2019s Capacitor\" is prioritized. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Maria, I'm so glad you're here! I just wanted to confirm our plan for the Valentine's Day party later. Are you still able to help with the seating arrangement and testing the latte recipe at 3 PM? Klaus has the projector set up for the quantum game, but I'd love your eye for details too."
+        ],
+        [
+          "Maria Lopez",
+          "Isabella, absolutely! I'll be there at 3 PM sharp to handle the seating, test the latte, and double-check the playlist. Klaus and I already synced on the physics games\u2014I\u2019ll make sure 'Cupid\u2019s Capacitor' is front and center. Don\u2019t worry, everything\u2019ll be perfect!"
+        ]
+      ]
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 78,
+        "y": 21,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf7d\ufe0f\u2615",
+      "description": "Having lunch at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 12:09:50"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 120,
+  "curr_time": "February 13, 2023, 09:50:10",
+  "curr_tile": [
+    74,
+    23
+  ],
+  "daily_plan_req": "Maria Lopez\u662f\u4e2a\u665a\u7761\u7684\u4eba\uff0c\u901a\u5e38\u51cc\u66682\u70b9\u624d\u5f00\u59cb\u7761\u89c9\u3002\u5979\u6bcf\u5929\u81f3\u5c11\u82b13\u4e2a\u5c0f\u65f6\u770bTwitch\u6d41\u5a92\u4f53\u6216\u73a9\u6e38\u620f\uff0c\u5176\u4f59\u65f6\u95f4\u5927\u90e8\u5206\u5728\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u6216\u8005\u4e0a\u8bfe\uff0c\u5076\u5c14\u5979\u4e5f\u4f1a\u5728\u4e0b\u5348\u95f2\u901bHobbs Cafe\uff0c\u65e9\u4e2d\u665a\u90fd\u4f1a\u5728Hobbs Cafe\u5403\u996d\u3002",
+  "name": "Maria Lopez",
+  "first_name": "Maria",
+  "last_name": "Lopez",
+  "age": 21,
+  "innate": "\u7cbe\u529b\u5145\u6c9b\u3001\u70ed\u60c5\u3001\u597d\u5b66\u3001\u4e50\u89c2\u5411\u4e0a",
+  "learned": "Maria Lopez\u662fOak Hill\u5b66\u9662\u5b66\u4e60\u7269\u7406\u5b66\u7684\u5b66\u751f\uff0c\u4e5f\u662f\u4e00\u540d\u517c\u804cTwitch\u6e38\u620f\u4e3b\u64ad\uff0c\u5979\u559c\u6b22\u4e0e\u4eba\u4ea4\u6d41\u5e76\u63a2\u7d22\u65b0\u60f3\u6cd5\u3002",
+  "currently": "Maria Lopez\u6b63\u5728\u653b\u8bfb\u5979\u7684\u7269\u7406\u5b66\u4f4d\uff0c\u5e76\u5728Twitch\u4e0a\u64ad\u653e\u6e38\u620f\u4ee5\u8d5a\u53d6\u989d\u5916\u6536\u5165\u3002\u5979\u51e0\u4e4e\u6bcf\u5929\u90fd\u53bbHobbs Cafe\u5496\u5561\u9986\u5b66\u4e60\u548c\u5403\u996d\u3002Maria\u76ee\u524d\u662f\u5355\u8eab\uff0c\u5979\u5e0c\u671b\u9047\u5230\u4e00\u4e2a\u8ddf\u5979\u8c08\u5f97\u6765\u7684\uff0c\u6709\u8da3\u7684\u7537\u5b69\u5b50\uff0c\u8bf4\u4e0d\u5b9a\u60c5\u4eba\u8282\u7684Hobbs Cafe\u805a\u4f1a\u662f\u4e00\u4e2a\u8131\u5355\u673a\u4f1a\u5462\u3002",
+  "lifestyle": "Maria Lopez \u51cc\u66682\u70b9\u5de6\u53f3\u4e0a\u5e8a\u7761\u89c9\uff0c\u7761\u89c9\u524d\u901a\u5e38\u5979\u4f1a\u542c\u4e00\u4f1a\u513f\u767d\u566a\u97f3\u52a9\u7720\u3002\u65e9\u4e0a9\u70b9\u5de6\u53f3\u8d77\u5e8a\uff0c\u8d77\u5e8a\u540e\u5979\u901a\u5e38\u6d17\u6f31\u534a\u5c0f\u65f6\u540e\uff0c\u51fa\u53d1\u53bbHobbs Cafe\u5403\u65e9\u9910\uff08\u5496\u5561\u548c\u4e09\u660e\u6cbb\uff09\u3002\u63a5\u7740\uff0c\u5979\u4f1a\u53bb\u4e0a\u8bfe\u6216\u8005\u53bb\u56fe\u4e66\u9986\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u3002\u4e2d\u534812\u70b9\u5de6\u53f3\u51fa\u53d1\u53bbHobbs Cafe \u5403\u5348\u996d\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u63a5\u7740\u56de\u5230\u5bbf\u820d\u5348\u4f111\u5c0f\u65f6\u3002\u4e0b\u53482\u70b9\u5de6\u53f3\u5f00\u59cb\uff0c\u5982\u679c\u4e0d\u4e0a\u8bfe\u7684\u8bdd\u5979\u4f1a\u5728\u5bbf\u820d\u6216\u8005Hobbs Cafe\u770bTwitch\u6d41\u5a92\u4f53\u6216\u73a9\u6e38\u620f\u3002\u4e0b\u53486\u70b9\u5de6\u53f3\u5403\u665a\u996d\uff08\u5927\u69821\u5c0f\u65f6\uff09\uff0c\u7136\u540e\u5728\u5bbf\u820d\u7ee7\u7eed\u5b66\u4e60\uff0c\u5076\u5c14\u4e5f\u4f1a\u53c2\u52a0\u670b\u53cb\u7684\u6d3e\u5bf9\uff0c\u53e6\u5916\uff0cMaria Lopez\u662f\u4e2a\u71ac\u591c\u515a\uff0c\u5979\u901a\u5e38\u51cc\u66682\u70b9\u5230\u65e9\u4e0a9\u70b9\u7761\u89c9\uff0c\u5728\u51cc\u66682\u70b9\u4e4b\u524d\u5979\u4f1a\u71ac\u591c\u594b\u6218\u4e00\u4f1a\u513f\u5979\u7684\u5b66\u4f4d\u8bba\u6587",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maria Lopez's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 150,
+  "importance_trigger_curr": 130,
+  "importance_ele_n": 7,
+  "thought_count": 5,
+  "daily_req": [
+    "2:00~9:00 \u7761\u89c9\uff08\u7761\u524d\u542c\u767d\u566a\u97f3\uff09",
+    "9:00~9:30 \u6d17\u6f31",
+    "9:30~10:30 Hobbs Cafe\u65e9\u9910\uff08\u5496\u5561\u548c\u4e09\u660e\u6cbb\uff09",
+    "10:30~12:00 \u56fe\u4e66\u9986\u5b66\u672f\u7814\u7a76",
+    "12:00~12:30 Hobbs Cafe\u5348\u996d",
+    "12:30~13:30 \u5bbf\u820d\u5348\u4f11",
+    "13:30~16:30 Hobbs Cafe\u89c2\u770bTwitch\u6d41\u5a92\u4f53/\u73a9\u6e38\u620f\uff08\u517c\u804c\u76f4\u64ad\u65f6\u6bb5\uff09",
+    "16:30~18:00 \u56de\u5bbf\u820d\u7ee7\u7eed\u5b66\u4e60",
+    "18:00~19:00 Hobbs Cafe\u665a\u9910",
+    "19:00~22:00 \u5bbf\u820d\u5b66\u4e60/\u8bba\u6587\u5199\u4f5c",
+    "22:00~0:00 Twitch\u76f4\u64ad/\u6e38\u620f\u5a31\u4e50",
+    "0:00~2:00 \u51c6\u5907\u5165\u7761\uff08\u542c\u767d\u566a\u97f3\uff09"
+  ],
+  "f_daily_schedule": [],
+  "f_daily_schedule_hourly_org": [],
+  "act_address": "the Ville:Hobbs Cafe:cafe:refrigerator",
+  "act_start_time": "February 13, 2023, 09:50:00",
+  "act_duration": 2100,
+  "act_description": "preparing_for_Valentines_Day_party_at_Hobbs_Cafe",
+  "act_pronunciatio": "\ud83d\udc96\u2615",
+  "act_event": [
+    "Maria Lopez",
+    "is",
+    "preparing_for_Valentines_Day_party_at_Hobbs_Cafe"
+  ],
+  "act_obj_description": "in use",
+  "act_obj_pronunciatio": "\ud83d\udd27\u2705",
+  "act_obj_event": [
+    "refrigerator",
+    "is",
+    "in use"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Isabella Rodriguez": 799
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [
+    [
+      73,
+      22
+    ],
+    [
+      73,
+      21
+    ],
+    [
+      73,
+      20
+    ],
+    [
+      73,
+      19
+    ]
+  ],
+  "relationships": {
+    "Isabella Rodriguez": "Isabella Rodriguez and Maria Lopez are acquaintances who interact at Hobbs Cafe, where Isabella is the owner and Maria is a customer. Their relationship appears to be friendly and casual, primarily centered around the caf\u00e9."
+  },
+  "hobby": "Maria likes playing games very much, actually, she likes all fancy things(containing physics of course) and delicious foods, she likes chatting with people as well",
+  "f_daily_action_list": [
+    [
+      "February 13, 2023, 06:50:00",
+      "sleep at home",
+      7800.0
+    ],
+    [
+      "February 13, 2023, 09:00:00",
+      "taking a shower and getting ready at home",
+      1800.0
+    ],
+    [
+      "February 13, 2023, 09:30:00",
+      "having breakfast at Hobbs Cafe",
+      880.0
+    ],
+    [
+      "February 13, 2023, 09:44:40",
+      "about preparing a Valentine's Day party featuring",
+      320.0
+    ],
+    [
+      "February 13, 2023, 09:50:00",
+      "preparing_for_Valentines_Day_party_at_Hobbs_Cafe",
+      2100
+    ]
+  ]
+}

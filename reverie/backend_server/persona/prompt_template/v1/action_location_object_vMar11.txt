@@ -1,0 +1,20 @@
+Variables: 
+!<INPUT 0>! -- Persona name
+!<INPUT 1>! -- Persona's target arena
+!<INPUT 2>! -- Persona's target sector range
+!<INPUT 3>! -- Persona name
+!<INPUT 4>! -- action
+!<INPUT 5>! -- action
+!<INPUT 6>! -- Persona name
+!<INPUT 7>! -- Persona current sector
+!<INPUT 8>! -- Persona current arena
+
+<commentblockmarker>###</commentblockmarker>
+Task -- choose an appropriate area  from the area options for a task at hand.
+!<INPUT 0>! is currently in !<INPUT 8>! at !<INPUT 7>!.
+!<INPUT 0>! is going to !<INPUT 1>! that has the following areas: {!<INPUT 2>!}
+* Stay in the current area if the activity can be done there.
+* NEVER go into other people's rooms unless necessary.
+* Don't output content except for the chosen area.
+!<INPUT 3>! is !<INPUT 4>!. For !<INPUT 5>!, !<INPUT 6>! should go to the following area in !<INPUT 1>!.MUST pick one of {!<INPUT 2>!}, and don't output irrelevant text.
+

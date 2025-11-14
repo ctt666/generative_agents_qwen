@@ -1,0 +1,18 @@
+decide_to_react_v1.txt
+
+
+<commentblockmarker>###</commentblockmarker>
+Task -- given 'Context' and two options that a subject can take, determine which option is the most acceptable.
+
+### Context
+!<INPUT 0>!
+!<INPUT 1>!
+Right now, it is !<INPUT 2>!.
+!<INPUT 3>!
+!<INPUT 4>!
+
+My question: Of the following two options, what should !<INPUT 5>! do?
+Option 1: Wait on !<INPUT 6>! until !<INPUT 7>! is done !<INPUT 8>!
+Option 2: Continue on to !<INPUT 6>! now
+* Reasoning: Let's think step by step.
+* Format: Only output 'Option 1' or 'Option 2', don't output irrelevant text.

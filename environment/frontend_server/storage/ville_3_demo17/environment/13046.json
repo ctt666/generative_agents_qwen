@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 77,
+        "y": 19,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\uddf9\ud83c\udf89",
+      "description": "cleaning up the Hobbs Cafe venue and concluding party-related tasks @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 75,
+        "y": 14,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf89\ud83d\udc96",
+      "description": "participating in Valentine's Day party hosting and interactive activities at Isabella Rodriguez's place @ the Ville:Isabella Rodriguez's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 75,
+        "y": 14,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\u2615\ud83c\udf89",
+      "description": "Assisting with the Valentine's Day party at Isabella's Party Venue, testing the new latte recipe, and observing social interaction dynamics @ the Ville:Isabella Rodriguez's apartment:main room:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 19:04:20"
+  }
+}

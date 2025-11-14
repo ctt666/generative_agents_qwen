@@ -1,0 +1,188 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 120,
+  "curr_time": "February 14, 2023, 20:20:10",
+  "curr_tile": [
+    75,
+    14
+  ],
+  "daily_plan_req": "Klaus Mueller\u901a\u5e38\u5927\u90e8\u5206\u65f6\u95f4\u90fd\u5728\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u6216\u8005\u4e0a\u8bfe\uff0c\u5728\u5bbf\u820d\u5403\u65e9\u9910\uff0c\u5728Hobbs Cafe\u5496\u5561\u9986\u5403\u5348\u9910\u548c\u665a\u9910\u3002 ",
+  "name": "Klaus Mueller",
+  "first_name": "Klaus",
+  "last_name": "Mueller",
+  "age": 20,
+  "innate": "\u5584\u826f\u3001\u597d\u5947\u3001\u70ed\u60c5",
+  "learned": "Klaus Mueller\u662fOak Hill\u5b66\u9662\u793e\u4f1a\u5b66\u4e13\u4e1a\u7684\u5b66\u751f\u3002\u4ed6\u5bf9\u793e\u4f1a\u6b63\u4e49\u5145\u6ee1\u70ed\u60c5\uff0c\u559c\u6b22\u63a2\u7d22\u4e0d\u540c\u7684\u89c2\u70b9\u3002",
+  "currently": "Klaus Mueller is balancing final preparations for Isabella\u2019s Valentine\u2019s Day party and refining his research case study on Hobbs Cafe\u2019s social dynamics amid gentrification.  \n- **Before 3:00 PM**: At Hobbs Cafe, he synchronizes the romantic playlist and lighting with Maria Lopez and Isabella Rodriguez using a projector, while verifying the logistics of physics-themed games (e.g., quantum entanglement activities).  \n- **3:00 PM**: Joins Maria and Isabella at the party venue (Isabella\u2019s location) to finalize decorations, seating arrangements, and interactive game setups.  \n- **At the party**: Collaborates with Maria to integrate physics-themed games into the event, aligning them with their Hobbs Cafe case study, and tests a latte recipe during preparations.  \n\nKlaus remains focused on harmonizing the event\u2019s academic and social goals, though he feels mild anxiety over coordinating technical elements. His research paper outline, which ties Hobbs Cafe\u2019s gentrification context to the party\u2019s social dynamics, continues to evolve. The day\u2019s dual demands energize him, fueled by the prospect of working closely with Maria and potential romantic opportunities.",
+  "lifestyle": "Klaus Mueller\u665a\u4e0a11\u70b9\u5de6\u53f3\u4e0a\u5e8a\u7761\u89c9\uff0c\u7761\u89c9\u524d\u4ed6\u4e60\u60ef\u542c\u534a\u5c0f\u65f6\u7684\u8f7b\u97f3\u4e50\u52a9\u7720\u3002\u65e9\u4e0a7\u70b9\u5de6\u53f3\u9192\u6765\uff0c\u7136\u540e\u662f\u534a\u5c0f\u65f6\u7684\u51a5\u60f3\uff0c\u7136\u540e\u6d17\u6f31\u7a7f\u8863\u3002\u65e9\u4e0a8\u70b9\u5de6\u53f3\u5403\u65e9\u9910\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u63a5\u7740\u51fa\u53d1\u4e0a\u8bfe\u6216\u8005\u53bb\u56fe\u4e66\u9986\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u3002\u4e2d\u534812\u70b9\u5de6\u53f3\u5230Hobbs Cafe\u5403\u5348\u9910\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u63a5\u7740\u56de\u5230\u5bbf\u820d\u5348\u4f11\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u7136\u540e\u518d\u51fa\u53d1\u4e0a\u8bfe\u6216\u8005\u53bb\u56fe\u4e66\u9986\u3002\u4e0b\u53485\u70b9\u5de6\u53f3\u5403\u665a\u996d\uff08\u5927\u69821\u5c0f\u65f6\uff09\uff0c\u665a\u996d\u540e\uff0c\u4ed6\u901a\u5e38\u4f1a\u53bb\u6563\u6b65\u6216\u8005\u8fd0\u52a8\u534a\u5c0f\u65f6\uff0c\u7136\u540e\u56de\u5bbf\u820d\u590d\u4e60\u4eca\u5929\u7684\u77e5\u8bc6\uff0c\u5076\u5c14\u4e5f\u4f1a\u548c\u670b\u53cb\u4e00\u8d77\u4e3e\u529e\u6d3e\u5bf9\u3002",
+  "living_area": "the Ville:Dorm for Oak Hill College:Klaus Mueller's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 150,
+  "importance_trigger_curr": 61,
+  "importance_ele_n": 18,
+  "thought_count": 5,
+  "daily_req": [
+    "\u65e9\u4e0a7\u70b9~8\u70b9 \u51a5\u60f3\u3001\u6d17\u6f31\u3001\u65e9\u9910",
+    "8\u70b930\u5206~12\u70b9 \u5728Hobbs\u5496\u5561\u9986\u534f\u8c03\u60c5\u4eba\u8282\u6d3e\u5bf9\u7684\u6d6a\u6f2b\u64ad\u653e\u5217\u8868\u548c\u706f\u5149\u8bbe\u7f6e\uff0c\u4e0eMaria Lopez\u548cIsabella Rodriguez\u5408\u4f5c\u4f7f\u7528\u6295\u5f71\u4eea\uff0c\u540c\u65f6\u786e\u8ba4\u7269\u7406\u4e3b\u9898\u6e38\u620f\uff08\u5982\u91cf\u5b50\u7ea0\u7f20\u6d3b\u52a8\uff09\u7684\u7269\u6d41\u5b89\u6392",
+    "12\u70b9~12\u70b9\u534a \u5348\u9910\u65f6\u95f4\uff08\u5728Hobbs\u5496\u5561\u9986\uff09",
+    "12\u70b9\u534a~13\u70b9 \u5348\u4f11\uff08\u53ef\u80fd\u7f29\u77ed\u4e3a20\u5206\u949f\u5c0f\u61a9\uff09",
+    "13\u70b9~15\u70b9 \u7ee7\u7eed\u5b8c\u5584\u5496\u5561\u9986\u7684\u6d3e\u5bf9\u6280\u672f\u7ec6\u8282\u5e76\u540c\u6b65\u7814\u7a76\u6848\u4f8b\u6570\u636e",
+    "15\u70b9~18\u70b9 \u5728Isabella\u7684\u6d3e\u5bf9\u573a\u5730\u8c03\u6574\u88c5\u9970\u3001\u5ea7\u4f4d\u548c\u4e92\u52a8\u6e38\u620f\u88c5\u7f6e",
+    "18\u70b9~19\u70b9 \u665a\u9910\u65f6\u95f4\uff08\u53ef\u80fd\u643a\u5e26\u7b80\u9910\u5728\u6d3e\u5bf9\u573a\u5730\u5feb\u901f\u7528\u9910\uff09",
+    "19\u70b9~21\u70b9 \u534f\u52a9\u4e3e\u529e\u6d3e\u5bf9\u5e76\u6d4b\u8bd5\u65b0\u7814\u53d1\u7684\u62ff\u94c1\u914d\u65b9\uff0c\u540c\u65f6\u89c2\u5bdf\u8bb0\u5f55\u793e\u4f1a\u4e92\u52a8\u52a8\u6001",
+    "21\u70b9~22\u70b9 \u6563\u6b65\u6216\u8f7b\u5ea6\u8fd0\u52a8\uff08\u5728\u6d3e\u5bf9\u7ed3\u675f\u540e\u77ed\u6682\u8fdb\u884c\uff09",
+    "22\u70b9~22\u70b9\u534a \u590d\u4e60\u5f53\u65e5\u7814\u7a76\u7b14\u8bb0\u5e76\u4e0eMaria\u8ba8\u8bba\u540e\u7eed\u7814\u7a76\u65b9\u5411",
+    "22\u70b9\u534a~23\u70b9 \u542c\u534a\u5c0f\u65f6\u8f7b\u97f3\u4e50\u52a9\u7720",
+    "23\u70b9~\u6b21\u65e57\u70b9 \u7761\u7720"
+  ],
+  "f_daily_schedule": [],
+  "f_daily_schedule_hourly_org": [],
+  "act_address": "the Ville:Isabella Rodriguez's apartment:main room:refrigerator",
+  "act_start_time": "February 14, 2023, 20:11:00",
+  "act_duration": 2940,
+  "act_description": "Assisting with the Valentine's Day party at Isabella's Party Venue, testing the new latte recipe, and observing social interaction dynamics",
+  "act_pronunciatio": "\u2615\u2764\ufe0f",
+  "act_event": [
+    "Klaus Mueller",
+    "is",
+    "Assisting with the Valentine's Day party at Isabella's Party Venue, testing the new latte recipe, and observing social interaction dynamics"
+  ],
+  "act_obj_description": "idle",
+  "act_obj_pronunciatio": "\ud83d\udca4",
+  "act_obj_event": [
+    "refrigerator",
+    "is",
+    "idle"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Maria Lopez": 1,
+    "Isabella Rodriguez": 745
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [],
+  "relationships": {
+    "Maria Lopez": "Maria Lopez and Klaus Mueller are close friends and classmates who collaborate on academic projects, such as their cafe case study on social dynamics. Maria secretly has a crush on Klaus, which adds a layer of personal excitement and nervousness when they interact. Despite their busy schedules, they coordinate to work together on event planning, including integrating physics-themed games into the Valentine's Day party at Isabella Rodriguez's place. Their relationship is built on mutual respect, shared academic interests, and a growing emotional connection on Maria's side.",
+    "Isabella Rodriguez": "Isabella Rodriguez and Klaus Mueller share a friendly and collaborative relationship. Klaus is a regular customer at Hobbs Cafe and a trusted partner in organizing events, such as the Valentine's Day party. He contributes by assisting with technical aspects like the projector and music setup, reflecting a mutual respect and shared enthusiasm for creating engaging community experiences."
+  },
+  "hobby": "Klaus is typically research student, he likes spending time in library for his research. In his spare time, he will go travelling and take photos.",
+  "f_daily_action_list": [
+    [
+      "February 14, 2023, 09:30:00",
+      "Adjusting romantic lighting setup using projector at Hobbs Cafe with Maria Lopez and Isabella Rodriguez",
+      160.0
+    ],
+    [
+      "February 14, 2023, 09:32:40",
+      "Maria Lopez chat with Klaus Mueller, Conversing about integrating physics-themed attractions like a Newton's cradle \"love meter,\" Cupid's Capacitor game, and quantum entanglement puzzles with romantic ambiance through synchronized lights and music, while coordinating latte taste-tests, logistical preparations, and a 3 PM deadline for the cafe event.",
+      1220.0
+    ],
+    [
+      "February 14, 2023, 09:53:00",
+      "Adjusting romantic lighting setup using projector at Hobbs Cafe with Maria Lopez and Isabella Rodriguez",
+      660.0
+    ],
+    [
+      "February 14, 2023, 10:04:00",
+      "Isabella Rodriguez chat with Klaus Mueller, Conversing about finalizing event preparations including quantum entanglement game setup, romantic playlist synchronization with projector and lights, table arrangements, physics activity materials, gift bags with thematic cards and tokens, and testing the latte recipe to ensure everything is ready for the guests.",
+      1080.0
+    ],
+    [
+      "February 14, 2023, 10:22:00",
+      "Adjusting romantic lighting setup using projector at Hobbs Cafe with Maria Lopez and Isabella Rodriguez",
+      2280.0
+    ],
+    [
+      "February 14, 2023, 11:00:00",
+      "Verifying logistics for quantum entanglement activities and physics-themed games setup at Hobbs Cafe",
+      3600.0
+    ],
+    [
+      "February 14, 2023, 12:00:00",
+      "Having lunch at Hobbs Cafe",
+      1800.0
+    ],
+    [
+      "February 14, 2023, 12:30:00",
+      "Taking a 20-minute power nap at Hobbs Cafe after lunch to prepare for afternoon tasks",
+      1200.0
+    ],
+    [
+      "February 14, 2023, 12:50:00",
+      "Continuing adjustments to the romantic lighting setup using the projector at Hobbs Cafe",
+      10.0
+    ],
+    [
+      "February 14, 2023, 12:50:10",
+      "Isabella Rodriguez chat with Klaus Mueller, Conversing about party preparations, Isabella and Klaus coordinate projector and lighting adjustments, plan to test the quantum game and jazz/classical playlist with Maria's latte sample, and decide to add physics-themed trinkets like mini magnets or coffee cup stickers to the gift bags for a cohesive theme.",
+      590.0
+    ],
+    [
+      "February 14, 2023, 13:00:00",
+      "Continuing adjustments to the romantic lighting setup using the projector at Hobbs Cafe",
+      3600.0
+    ],
+    [
+      "February 14, 2023, 14:00:00",
+      "Synchronizing research case study data on Hobbs Cafe's social dynamics and gentrification context at Hobbs Cafe",
+      3600.0
+    ],
+    [
+      "February 14, 2023, 15:00:00",
+      "Adjusting decorations, seating arrangements, and interactive game setups at Isabella's Party Venue",
+      110.0
+    ],
+    [
+      "February 14, 2023, 15:01:50",
+      "Maria Lopez chat with Klaus Mueller, Conversing about setting up \"Cupid\u2019s Capacitor\" for the party, Maria and Klaus coordinate syncing the quantum projector with a romantic playlist, testing a chocolate latte\u2019s \"blush scale\" sweetness, adjusting seating into a \"quantum entanglement\" configuration, and enlisting Isabella to fluff heart cushions, blending physics-themed humor with meticulous planning.",
+      1450.0
+    ],
+    [
+      "February 14, 2023, 15:26:00",
+      "Adjusting physics-themed decorations, quantum entanglement seating configuration, and interactive game setups at Isabella's Party Venue",
+      9240.0
+    ],
+    [
+      "February 14, 2023, 18:00:00",
+      "Having dinner at Isabella's Party Venue",
+      10.0
+    ],
+    [
+      "February 14, 2023, 18:00:10",
+      "Maria Lopez chat with Klaus Mueller, Conversing about the final preparations for their quantum-themed Valentine's Day event, Maria and Klaus coordinate the synchronization of Klaus\u2019s quantum projector with Maria\u2019s \"Cupid\u2019s Capacitor,\" adjust heart-shaped cushion placements and romantic playlists, confirm backup power systems for Isabella\u2019s projection setup, and arrange a coffee-tasting exchange ahead of the guests\u2019 arrival.",
+      410.0
+    ],
+    [
+      "February 14, 2023, 18:07:00",
+      "Adjusting physics-themed decorations and quantum entanglement seating configuration at Isabella's Party Venue",
+      3180.0
+    ],
+    [
+      "February 14, 2023, 19:00:00",
+      "Assisting with the Valentine's Day party at Isabella's Party Venue, testing the new latte recipe, and observing social interaction dynamics",
+      3620.0
+    ],
+    [
+      "February 14, 2023, 20:00:20",
+      "Isabella Rodriguez chat with Klaus Mueller, Conversing about final preparations for the event, Isabella and Klaus confirm the projector's flawless synchronization with the playlist, test the quantum game interface's responsiveness, and verify that gift bags with physics-themed tokens are ready, ensuring the cafe's social dynamics-themed party setup is complete.",
+      640.0
+    ],
+    [
+      "February 14, 2023, 20:11:00",
+      "Assisting with the Valentine's Day party at Isabella's Party Venue, testing the new latte recipe, and observing social interaction dynamics",
+      2940
+    ]
+  ]
+}

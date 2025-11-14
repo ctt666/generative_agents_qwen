@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 68,
+        "y": 30,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\udd1d\ud83d\udce6",
+      "description": "coordinating with suppliers to replenish stock and verifying inventory levels @ the Ville:Harvey Oak Supply Store:supply store:supply store product shelf",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 119,
+        "y": 20,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "academic_research_at_library @ the Ville:Oak Hill College:library:library sofa",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 131,
+        "y": 46,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+      "description": "coursework review and academic research @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 15, 2023, 11:54:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 81,
+        "y": 21,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": ", though the content of the conversation is not visible @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi Klaus! How's your lunch today? We're all set for the Valentine's Day party tonight\u2014hope you'll join us!"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi Isabella! Looking forward to the party tonight. Any special cocktails you\u2019ve prepared for the occasion? I might bring a friend along later if that\u2019s okay."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Oh, absolutely! I've crafted two special cocktails for tonight\u2014Valentine's Spritz with rose-infused gin and a Chocolate Heart Martini for something richer. Both are crowd-pleasers! And of course, bring your friend\u2014more hearts make the celebration brighter. I'll save a couple of seats at the counter for you both. Can't wait to see you at 5!"
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Isabella! I'll arrive around 6:30 PM and bring Maria. Your cocktails sound fantastic\u2014I'm sure we'll enjoy them!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 57,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\ude34\ud83d\udecf\ufe0f",
+      "description": "Taking a nap in the dormitory @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 76,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": ", though the content of the conversation is not visible @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "Hi Klaus! How's your lunch today? We're all set for the Valentine's Day party tonight\u2014hope you'll join us!"
+        ],
+        [
+          "Klaus Mueller",
+          "Hi Isabella! Looking forward to the party tonight. Any special cocktails you\u2019ve prepared for the occasion? I might bring a friend along later if that\u2019s okay."
+        ],
+        [
+          "Isabella Rodriguez",
+          "Oh, absolutely! I've crafted two special cocktails for tonight\u2014Valentine's Spritz with rose-infused gin and a Chocolate Heart Martini for something richer. Both are crowd-pleasers! And of course, bring your friend\u2014more hearts make the celebration brighter. I'll save a couple of seats at the counter for you both. Can't wait to see you at 5!"
+        ],
+        [
+          "Klaus Mueller",
+          "Thanks, Isabella! I'll arrive around 6:30 PM and bring Maria. Your cocktails sound fantastic\u2014I'm sure we'll enjoy them!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 13:26:00"
+  }
+}

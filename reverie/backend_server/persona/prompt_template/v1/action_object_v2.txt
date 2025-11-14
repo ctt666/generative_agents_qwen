@@ -1,0 +1,7 @@
+Variables: 
+!<INPUT 0>! -- curr action seq
+!<INPUT 1>! -- Objects available
+
+<commentblockmarker>###</commentblockmarker>
+Current activity: !<INPUT 0>!
+According to the 'Current activity', pick one most relevant object from the {!<INPUT 1>!} and don't output irrelevant text.

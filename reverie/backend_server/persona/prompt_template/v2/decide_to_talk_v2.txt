@@ -1,0 +1,19 @@
+decide_to_talk_v1.txt
+
+<commentblockmarker>###</commentblockmarker>
+Task -- given context, determine whether the subject will initiate a conversation with another. 
+
+### BasicInfo
+!<INPUT 0>!
+
+### Context
+Right now, it is !<INPUT 1>!.!<INPUT 2>!
+Relationship: !<INPUT 3>!
+
+### Event
+!<INPUT 4>!
+!<INPUT 5>!
+
+Question: Would !<INPUT 6>! initiate a conversation with !<INPUT 7>!?
+* Reasoning: Let's think step by step.
+* Format: Only output 'yes' or 'no', don't output irrelevant text.

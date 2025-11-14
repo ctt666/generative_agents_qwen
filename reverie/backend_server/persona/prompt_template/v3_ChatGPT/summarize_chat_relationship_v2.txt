@@ -1,0 +1,19 @@
+summarize_chat_relationship_v2.txt
+
+Variables: 
+!<INPUT 0>! -- Basic Info
+!<INPUT 1>! -- Event Info
+!<INPUT 2>! -- curr persona name
+!<INPUT 3>! -- target_persona.scratch.name
+
+<commentblockmarker>###</commentblockmarker>
+### BasicInfo
+!<INPUT 0>!
+
+### Event
+!<INPUT 1>!
+
+Based on the 'BasicInfo' and 'Event' above, predict and summarize !<INPUT 2>! and !<INPUT 3>!'s relationship.
+* Answer in English.
+* Keep the answer concisely,don't output the reasoning process and irrelevant content.
+"

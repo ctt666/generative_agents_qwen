@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 74,
+        "y": 23,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udecb\ufe0f\u2615",
+      "description": "arranging seating arrangements for the Valentine's Day party while occasionally serving afternoon customers at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 126,
+        "y": 54,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfae\u2615",
+      "description": "Hobbs Cafe\u89c2\u770bTwitch\u6d41\u5a92\u4f53/\u73a9\u6e38\u620f\uff08\u517c\u804c\u76f4\u64ad\u65f6\u6bb5\uff09 @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 119,
+        "y": 24,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83d\udd2c",
+      "description": "academic research at library @ the Ville:Oak Hill College:library:library table",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 14:31:40"
+  }
+}

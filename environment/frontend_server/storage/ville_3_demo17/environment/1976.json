@@ -1,0 +1,71 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 76,
+        "y": 23,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": "Isabella Rodriguez chat with Klaus Mueller, Conversing about the upcoming Valentine's Day party, Isabella Rodriguez invites Klaus Mueller to attend and assist with preparations alongside Maria, including setting up decorations, arranging seating, testing a romantic playlist, and organizing physics-themed games. @ <persona> Klaus Mueller",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "\u55e8 Klaus\uff0c\u770b\u5230\u4f60\u53c8\u6765\u5403\u5348\u996d\u4e86\uff01\u6211\u6b63\u5fd9\u7740\u51c6\u5907\u660e\u5929\u7684\u60c5\u4eba\u8282\u6d3e\u5bf9\u5462\uff0c\u4eca\u665a\u7684\u88c5\u9970\u548c\u64ad\u653e\u5217\u8868\u90fd\u5feb\u641e\u5b9a\u4e86\u3002\u4f60\u660e\u5929\u4e0b\u5348\u4e94\u70b9\u6709\u7a7a\u6765\u53c2\u52a0\u5417\uff1f"
+        ],
+        [
+          "Klaus Mueller",
+          "\u5f53\u7136\uff0cIsabella\uff01\u6211\u5f88\u4e50\u610f\u53c2\u52a0\u3002\u660e\u5929\u4e0b\u5348\u4e94\u70b9\u51c6\u65f6\u5230\uff0c\u9700\u8981\u6211\u63d0\u524d\u5e2e\u5fd9\u5e03\u7f6e\u5417\uff1fMaria\u4e5f\u4f1a\u6765\u5427\uff1f"
+        ],
+        [
+          "Isabella Rodriguez",
+          "\u592a\u597d\u4e86\uff0cKlaus\uff01Maria\u4e0b\u5348\u4e09\u70b9\u4f1a\u6765\u5e2e\u5fd9\u5e03\u7f6e\uff0c\u4f60\u4e5f\u53ef\u4ee5\u90a3\u65f6\u5019\u6765\u4e00\u8d77\u51c6\u5907\u3002\u9700\u8981\u4f60\u5e2e\u5fd9\u8c03\u6574\u5ea7\u4f4d\u548c\u68c0\u67e5\u88c5\u9970\u54c1\u7684\u6446\u653e\u5462\u3002Maria\u4f1a\u5e26\u5979\u7684\u97f3\u54cd\u8bbe\u5907\u6765\u6d4b\u8bd5\u6d6a\u6f2b\u7684\u64ad\u653e\u5217\u8868\uff0c\u6211\u4eec\u53ef\u4ee5\u4e00\u8d77\u8bd5\u542c\u3002"
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds great, Isabella! I'll join Maria at 3 PM to help set up the decorations and collaborate on the physics-themed games. Let me know if there's anything specific I should prepare beforehand!"
+        ]
+      ]
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 57,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfe0\u2615\n",
+      "description": "traveling to home for\u5348\u4f11, from Hobbs Cafe @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 76,
+        "y": 22,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcac",
+      "description": "Isabella Rodriguez chat with Klaus Mueller, Conversing about the upcoming Valentine's Day party, Isabella Rodriguez invites Klaus Mueller to attend and assist with preparations alongside Maria, including setting up decorations, arranging seating, testing a romantic playlist, and organizing physics-themed games. @ <persona> Isabella Rodriguez",
+      "chat": [
+        [
+          "Isabella Rodriguez",
+          "\u55e8 Klaus\uff0c\u770b\u5230\u4f60\u53c8\u6765\u5403\u5348\u996d\u4e86\uff01\u6211\u6b63\u5fd9\u7740\u51c6\u5907\u660e\u5929\u7684\u60c5\u4eba\u8282\u6d3e\u5bf9\u5462\uff0c\u4eca\u665a\u7684\u88c5\u9970\u548c\u64ad\u653e\u5217\u8868\u90fd\u5feb\u641e\u5b9a\u4e86\u3002\u4f60\u660e\u5929\u4e0b\u5348\u4e94\u70b9\u6709\u7a7a\u6765\u53c2\u52a0\u5417\uff1f"
+        ],
+        [
+          "Klaus Mueller",
+          "\u5f53\u7136\uff0cIsabella\uff01\u6211\u5f88\u4e50\u610f\u53c2\u52a0\u3002\u660e\u5929\u4e0b\u5348\u4e94\u70b9\u51c6\u65f6\u5230\uff0c\u9700\u8981\u6211\u63d0\u524d\u5e2e\u5fd9\u5e03\u7f6e\u5417\uff1fMaria\u4e5f\u4f1a\u6765\u5427\uff1f"
+        ],
+        [
+          "Isabella Rodriguez",
+          "\u592a\u597d\u4e86\uff0cKlaus\uff01Maria\u4e0b\u5348\u4e09\u70b9\u4f1a\u6765\u5e2e\u5fd9\u5e03\u7f6e\uff0c\u4f60\u4e5f\u53ef\u4ee5\u90a3\u65f6\u5019\u6765\u4e00\u8d77\u51c6\u5907\u3002\u9700\u8981\u4f60\u5e2e\u5fd9\u8c03\u6574\u5ea7\u4f4d\u548c\u68c0\u67e5\u88c5\u9970\u54c1\u7684\u6446\u653e\u5462\u3002Maria\u4f1a\u5e26\u5979\u7684\u97f3\u54cd\u8bbe\u5907\u6765\u6d4b\u8bd5\u6d6a\u6f2b\u7684\u64ad\u653e\u5217\u8868\uff0c\u6211\u4eec\u53ef\u4ee5\u4e00\u8d77\u8bd5\u542c\u3002"
+        ],
+        [
+          "Klaus Mueller",
+          "Sounds great, Isabella! I'll join Maria at 3 PM to help set up the decorations and collaborate on the physics-themed games. Let me know if there's anything specific I should prepare beforehand!"
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:19:20"
+  }
+}

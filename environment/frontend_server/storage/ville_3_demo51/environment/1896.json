@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 75,
+        "y": 19,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcdd\u2764\ufe0f",
+      "description": "placing name cards and guestbook for the Valentine's Day Party @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 46,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf6a\ud83d\udcda",
+      "description": "preparing for the party in the dormitory, including baking scones and organizing materials @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 119,
+        "y": 20,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfa8\u2764\ufe0f",
+      "description": "attend library research (including distracted doodling of Valentine's Day motifs) @ the Ville:Oak Hill College:library:library sofa",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 14:26:00"
+  }
+}

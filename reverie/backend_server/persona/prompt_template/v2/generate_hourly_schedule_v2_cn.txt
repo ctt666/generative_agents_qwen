@@ -1,0 +1,40 @@
+generate_hourly_schedule_v2.txt
+
+Variables: 
+!<INPUT 0>! -- 日期
+!<INPUT 1>! -- 基本信息
+!<INPUT 2>! -- 角色名字
+!<INPUT 3>! -- 今日计划
+
+<commentblockmarker>###</commentblockmarker>
+这是!<INPUT 2>!的个人基本信息：
+!<INPUT 1>!
+
+这是!<INPUT 2>!'今天的日程安排'：
+!<INPUT 3>!
+
+严格根据上述!<INPUT 2>!'今天的日程安排'（不要有自己的想法），输出每小时的时间表计划。今日时间表内容输出如下，你需要把时间表中的[FILL_IN]替换为实际的日程安排内容，切记不能是类似‘无活动’的描述。最后，输出替换后的时间表，不要输出额外不相关内容：
+[!<INPUT 0>! -- 00:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 01:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 02:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 03:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 04:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 05:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 06:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 07:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 08:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 09:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 10:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 11:00 AM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 12:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 01:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 02:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 03:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 04:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 05:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 06:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 07:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 08:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 09:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 10:00 PM] 活动: [FILL_IN]
+[!<INPUT 0>! -- 11:00 PM] 活动: [FILL_IN]

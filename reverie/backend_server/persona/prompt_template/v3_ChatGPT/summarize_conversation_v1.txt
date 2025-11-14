@@ -1,0 +1,11 @@
+summarize_conversation_v1.txt
+
+Variables: 
+!<INPUT 0>! -- init_persona_name
+!<INPUT 1>! -- conversation
+
+<commentblockmarker>###</commentblockmarker>
+Conversation: 
+!<INPUT 1>!
+
+Summarize the conversation above in one sentence, make sure to start with 'conversing about '.

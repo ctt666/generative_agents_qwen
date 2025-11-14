@@ -1,0 +1,17 @@
+planning_thought_on_convo_v1.txt
+
+Variables: 
+!<INPUT 0>! -- All convo utterances
+!<INPUT 1>! -- persona name
+!<INPUT 2>! -- persona name
+!<INPUT 3>! -- persona name
+
+<commentblockmarker>###</commentblockmarker>
+[Conversation]
+!<INPUT 0>!
+
+Write down if there is anything from the conversation that !<INPUT 1>! need to remember for her planning, from !<INPUT 2>!'s perspective, in a full sentence.
+* Reasoning: think by step
+* Output format: output concisely, don't output irrelevant texts.
+    - If there is no need to remember for her planning, just and only output 'nothing'.
+    - Otherwise, start with '!<INPUT 1>! thought'

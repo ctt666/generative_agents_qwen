@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 65,
+        "y": 41,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\udd1d\ud83d\udce6",
+      "description": "coordinating with suppliers to replenish stock and verifying inventory levels @ the Ville:Harvey Oak Supply Store:supply store:supply store product shelf",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 119,
+        "y": 28,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf7d\ufe0f\u2615",
+      "description": "having_lunch_at_Hobbs_Cafe @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 127,
+        "y": 50,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\ude34\ud83c\udf73",
+      "description": "rest and prepare for lunch @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 15, 2023, 12:08:00"
+  }
+}

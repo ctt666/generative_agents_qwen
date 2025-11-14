@@ -1,0 +1,12 @@
+wake_up_hour_v1.txt
+
+Variables:
+!<INPUT 0>! -- 角色基本信息
+!<INPUT 1>! -- 生活作息
+!<INPUT 2>! -- 角色名称
+
+<commentblockmarker>###</commentblockmarker>
+!<INPUT 0>!
+
+In general, !<INPUT 1>!
+请输出!<INPUT 2>!的起床时间，例如：7am（am表示上午，pm表示下午），注意不要输出其他内容。

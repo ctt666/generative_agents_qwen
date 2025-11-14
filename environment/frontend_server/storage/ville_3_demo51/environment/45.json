@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 73,
+        "y": 15,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcf1\ud83d\udcf0",
+      "description": "read news or check phone @ the Ville:Isabella Rodriguez's apartment:main room:desk",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 57,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\ude34",
+      "description": "sleep @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:bed",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 131,
+        "y": 47,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udec1\ud83d\udc57",
+      "description": "wash and dress @ the Ville:Dorm for Oak Hill College:man's bathroom:bathroom sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:35:00"
+  }
+}

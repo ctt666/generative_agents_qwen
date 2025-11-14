@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 65,
+        "y": 42,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\ude91\u2615\ufe0f",
+      "description": "ensuring Maria and Klaus's seats and providing free coffee, with a brief lunch @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 109,
+        "y": 31,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf7d\ufe0f\u2615",
+      "description": "having_lunch_at_Hobbs_Cafe @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 117,
+        "y": 47,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\ude34\ud83c\udf73",
+      "description": "rest and prepare for lunch @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 15, 2023, 12:21:00"
+  }
+}

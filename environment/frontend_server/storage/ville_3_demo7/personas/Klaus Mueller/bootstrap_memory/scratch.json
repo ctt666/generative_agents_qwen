@@ -1,0 +1,129 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 120,
+  "curr_time": "February 14, 2023, 16:11:00",
+  "curr_tile": [
+    123,
+    25
+  ],
+  "daily_plan_req": "Klaus Mueller\u901a\u5e38\u5927\u90e8\u5206\u65f6\u95f4\u90fd\u5728\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u6216\u8005\u4e0a\u8bfe\uff0c\u5728\u5bbf\u820d\u5403\u65e9\u9910\uff0c\u5728Hobbs Cafe\u5496\u5561\u9986\u5403\u5348\u9910\u548c\u665a\u9910\u3002 ",
+  "name": "Klaus Mueller",
+  "first_name": "Klaus",
+  "last_name": "Mueller",
+  "age": 20,
+  "innate": "\u5584\u826f\u3001\u597d\u5947\u3001\u70ed\u60c5",
+  "learned": "Klaus Mueller\u662fOak Hill\u5b66\u9662\u793e\u4f1a\u5b66\u4e13\u4e1a\u7684\u5b66\u751f\u3002\u4ed6\u5bf9\u793e\u4f1a\u6b63\u4e49\u5145\u6ee1\u70ed\u60c5\uff0c\u559c\u6b22\u63a2\u7d22\u4e0d\u540c\u7684\u89c2\u70b9\u3002",
+  "currently": "**Klaus Mueller's Status for Tuesday, February 14:**  \nKlaus Mueller begins his day with a structured morning routine, meditating and reviewing coursework from **8:30 AM to 12:00 PM** in preparation for his academic sessions. After lunch at **Hobbs Cafe (12:30\u201313:30 PM)**, he resumes research from **1:00 PM to 5:00 PM**, adhering to his disciplined schedule. During lunch, he discreetly checks Maria Lopez\u2019s availability for the evening, noting her presence at the cafe and their shared dormmate rapport.  \n\nIn the late afternoon, Klaus tidies his dorm room (5:30\u20136:15 PM) and prepares a handwritten note paired with a dessert, intending to subtly express his feelings if he invites Maria to the party. At **6:30 PM**, he heads to **Hobbs Cafe**, where the Valentine\u2019s Day party\u2014confirmed to start at **6:00 PM**\u2014awaits. He plans to collaborate with Isabella Rodriguez on finalizing the lighting and sound setup before inviting Maria to join him for cocktails and conversation.  \n\nKlaus balances his routine with anticipation, ensuring his academic commitments are met while leaving space for potential connection with Maria. If she attends the party, he intends to ask her to stay later, blending structured planning with the evening\u2019s spontaneity. His day concludes with a quiet reflection on productivity, purpose, and the possibility of turning a routine Tuesday into something \u201cjust a little bit special.\u201d",
+  "lifestyle": "Klaus Mueller\u665a\u4e0a11\u70b9\u5de6\u53f3\u4e0a\u5e8a\u7761\u89c9\uff0c\u7761\u89c9\u524d\u4ed6\u4e60\u60ef\u542c\u534a\u5c0f\u65f6\u7684\u8f7b\u97f3\u4e50\u52a9\u7720\u3002\u65e9\u4e0a7\u70b9\u5de6\u53f3\u9192\u6765\uff0c\u7136\u540e\u662f\u534a\u5c0f\u65f6\u7684\u51a5\u60f3\uff0c\u7136\u540e\u6d17\u6f31\u7a7f\u8863\u3002\u65e9\u4e0a8\u70b9\u5de6\u53f3\u5403\u65e9\u9910\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u63a5\u7740\u51fa\u53d1\u4e0a\u8bfe\u6216\u8005\u53bb\u56fe\u4e66\u9986\u8fdb\u884c\u5b66\u672f\u7814\u7a76\u3002\u4e2d\u534812\u70b9\u5de6\u53f3\u5230Hobbs Cafe\u5403\u5348\u9910\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u63a5\u7740\u56de\u5230\u5bbf\u820d\u5348\u4f11\uff08\u5927\u6982\u534a\u5c0f\u65f6\uff09\uff0c\u7136\u540e\u518d\u51fa\u53d1\u4e0a\u8bfe\u6216\u8005\u53bb\u56fe\u4e66\u9986\u3002\u4e0b\u53485\u70b9\u5de6\u53f3\u5403\u665a\u996d\uff08\u5927\u69821\u5c0f\u65f6\uff09\uff0c\u665a\u996d\u540e\uff0c\u4ed6\u901a\u5e38\u4f1a\u53bb\u6563\u6b65\u6216\u8005\u8fd0\u52a8\u534a\u5c0f\u65f6\uff0c\u7136\u540e\u56de\u5bbf\u820d\u590d\u4e60\u4eca\u5929\u7684\u77e5\u8bc6\uff0c\u5076\u5c14\u4e5f\u4f1a\u548c\u670b\u53cb\u4e00\u8d77\u4e3e\u529e\u6d3e\u5bf9\u3002",
+  "living_area": "the Ville:Dorm for Oak Hill College:Klaus Mueller's room",
+  "concept_forget": 100,
+  "daily_reflection_time": 180,
+  "daily_reflection_size": 5,
+  "overlap_reflect_th": 4,
+  "kw_strg_event_reflect_th": 10,
+  "kw_strg_thought_reflect_th": 9,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 150,
+  "importance_trigger_curr": 59,
+  "importance_ele_n": 31,
+  "thought_count": 5,
+  "daily_req": [
+    "\u65e9\u4e0a7:00~7:30 \u51a5\u60f3",
+    "\u65e9\u4e0a7:30~8:00 \u6d17\u6f31\u7a7f\u8863",
+    "\u65e9\u4e0a8:00~8:30 \u5403\u65e9\u9910",
+    "\u4e0a\u53488:30~12:00 \u5b89\u9759\u590d\u4e60\u8bfe\u7a0b",
+    "\u4e2d\u534812:00~12:30 \u524d\u5f80Hobbs Cafe",
+    "\u4e2d\u534812:30~13:30 \u5728Hobbs Cafe\u5403\u5348\u9910",
+    "\u4e0b\u53481:00~5:00 \u8fdb\u884c\u5b66\u672f\u7814\u7a76",
+    "\u4e0b\u53485:00~5:30 \u8fd4\u56de\u5bbf\u820d",
+    "\u508d\u665a5:30~6:15 \u6574\u7406\u5bbf\u820d\u623f\u95f4\u5e76\u51c6\u5907\u624b\u5199\u4fbf\u6761\u4e0e\u751c\u70b9",
+    "\u508d\u665a6:30~6:45 \u524d\u5f80Hobbs Cafe\u53c2\u52a0\u60c5\u4eba\u8282\u6d3e\u5bf9",
+    "\u665a\u4e0a6:45~10:00 \u5728Hobbs Cafe\u53c2\u4e0e\u6d3e\u5bf9\u5e03\u7f6e\u3001\u9080\u8bf7Maria\u5171\u996e\u5e76\u793e\u4ea4",
+    "\u665a\u4e0a10:00~10:30 \u8fd4\u56de\u5bbf\u820d\u5e76\u6574\u7406\u6d3e\u5bf9\u540e\u7269\u54c1",
+    "\u665a\u4e0a10:30~11:00 \u542c\u8f7b\u97f3\u4e50\u52a9\u7720",
+    "\u665a\u4e0a11:00~\u51cc\u6668 \u7761\u89c9"
+  ],
+  "f_daily_schedule": [],
+  "f_daily_schedule_hourly_org": [],
+  "act_address": "the Ville:Oak Hill College:library:bookshelf",
+  "act_start_time": "February 14, 2023, 13:29:00",
+  "act_duration": 12660,
+  "act_description": "academic research",
+  "act_pronunciatio": "\ud83d\udcda\ud83d\udd0d",
+  "act_event": [
+    "Klaus Mueller",
+    "is",
+    "academic research"
+  ],
+  "act_obj_description": "idle",
+  "act_obj_pronunciatio": "\ud83d\udca4",
+  "act_obj_event": [
+    "bookshelf",
+    "is",
+    "idle"
+  ],
+  "chatting_with": null,
+  "chat": null,
+  "chatting_with_buffer": {
+    "Maria Lopez": -950,
+    "Isabella Rodriguez": 638
+  },
+  "chatting_end_time": null,
+  "act_path_set": true,
+  "planned_path": [],
+  "relationships": {
+    "Isabella Rodriguez": "Isabella Rodriguez and Klaus Mueller share a friendly and familiar relationship. As a regular customer at Hobbs Cafe, Klaus often visits Isabella\u2019s caf\u00e9, and she personally greets him upon arrival. Isabella values Klaus as a loyal customer, and there is a mutual sense of respect and warmth between them. While their interactions appear to be primarily centered around the caf\u00e9, there is a clear foundation of trust and comfort, indicating a positive personal connection beyond a typical customer-business owner relationship."
+  },
+  "hobby": "Klaus is typically research student, he likes spending time in library for his research. In his spare time, he will go travelling and take photos.",
+  "f_daily_action_list": [
+    [
+      "February 14, 2023, 00:00:00",
+      "sleep",
+      25200.0
+    ],
+    [
+      "February 14, 2023, 07:00:00",
+      "meditation",
+      1800.0
+    ],
+    [
+      "February 14, 2023, 07:30:00",
+      "washing and dressing",
+      1800.0
+    ],
+    [
+      "February 14, 2023, 08:00:00",
+      "eating breakfast",
+      1800.0
+    ],
+    [
+      "February 14, 2023, 08:30:00",
+      "reviewing coursework",
+      12600.0
+    ],
+    [
+      "February 14, 2023, 12:00:00",
+      "traveling to Hobbs Cafe",
+      1800.0
+    ],
+    [
+      "February 14, 2023, 12:30:00",
+      "eating lunch at Hobbs Cafe",
+      3300.0
+    ],
+    [
+      "February 14, 2023, 13:25:00",
+      ", though the content of the conversation is not visible",
+      240.0
+    ],
+    [
+      "February 14, 2023, 13:29:00",
+      "academic research",
+      12660
+    ]
+  ]
+}

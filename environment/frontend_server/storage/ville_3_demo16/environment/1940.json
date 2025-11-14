@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 76,
+        "y": 23,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf7d\ufe0f\u2615",
+      "description": "having lunch at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 86,
+        "y": 32,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\udd57\u2728",
+      "description": "having lunch at Hobbs Cafe (today's special salad) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 85,
+        "y": 32,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\u2615\ud83d\udc65",
+      "description": "Continuing conversation with Maria Lopez at Hobbs Cafe about sociology project progress, escape room design for Valentine's party, scheduling afternoon meetings, and coordinating star projector testing and Stardew Valley livestream plans @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:13:20"
+  }
+}

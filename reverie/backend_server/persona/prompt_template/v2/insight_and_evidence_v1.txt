@@ -1,0 +1,16 @@
+insight_and_evidence_v1.txt
+
+Variables: 
+!<INPUT 0>! -- Numbered list of event/thought statements
+!<INPUT 1>! -- Output number of insights
+!<INPUT 2>! -- persona name
+
+<commentblockmarker>###</commentblockmarker>
+Input:
+!<INPUT 0>!
+
+What the high-level insights can you infer from the above statements, generate at least !<INPUT 1>! statements.
+* Reasoning: think by step
+* Output format: output the insights and relevant evidence numbers, for example: insight-content (because of 1, 5, 3);insight-content (because of 1, 2, 3);...
+    - Don't output irrelevant texts.
+    - insight-content must starts with '!<INPUT 2>! thought'

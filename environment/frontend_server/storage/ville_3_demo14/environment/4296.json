@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 74,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\u2615\u2764\ufe0f",
+      "description": "serving afternoon customers at Hobbs Cafe while finalizing Valentine's Day party arrangements @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 74,
+        "y": 23,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf74\ud83c\udf07",
+      "description": "having dinner at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 131,
+        "y": 46,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83c\udfe0",
+      "description": "reviewing research paper on gentrification in low-income communities at home @ the Ville:Dorm for Oak Hill College:Klaus Mueller's room:desk",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 18:46:00"
+  }
+}

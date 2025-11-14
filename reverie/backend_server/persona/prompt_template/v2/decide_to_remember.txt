@@ -1,0 +1,14 @@
+decide_to_remember.txt
+
+Variables:
+!<INPUT 0>! -- 角色名称
+!<INPUT 1>! -- 对话内容
+
+<commentblockmarker>###</commentblockmarker>
+### Conversation
+!<INPUT 1>!
+
+According to the conversation above, should !<INPUT 0>! remember something important for his/her plan or action in the future?
+- If so, output the most important thing as thought by describing what, when, where and with whom, format in json string like: {"decide_to_remember": true, "thought": "something important"}
+- If not, output in json string: {"decide_to_remember": false, "thought": ""}
+- Don't output irrelevant text.

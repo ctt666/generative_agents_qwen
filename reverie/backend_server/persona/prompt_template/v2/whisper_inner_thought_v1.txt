@@ -1,0 +1,14 @@
+whisper_inner_thought_v1.txt
+
+Variables: 
+!<INPUT 0>! -- init persona name
+!<INPUT 1>! -- whisper
+
+<commentblockmarker>###</commentblockmarker>
+Thought: !<INPUT 1>!
+
+Translate the above thought into a sentence from !<INPUT 0>!'s respect.
+* Reasoning: think by step, the 'You' in original thought means !<INPUT 0>!.
+* Output format:
+    - output concisely and in English, don't output irrelevant texts.
+    - don't output quota.

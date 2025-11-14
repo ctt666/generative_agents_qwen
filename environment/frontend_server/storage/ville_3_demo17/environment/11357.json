@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 79,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udc69\u200d\u2764",
+      "description": "collaborating with Maria and Klaus to arrange seating, test romantic playlist, and set up quantum entanglement game projector at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 126,
+        "y": 54,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\u270d\ufe0f",
+      "description": "academic paper writing at dormitory @ the Ville:Dorm for Oak Hill College:Maria Lopez's room:computer",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 76,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udcda\ud83d\udd04",
+      "description": "Synchronizing research case study data on Hobbs Cafe's social dynamics and gentrification context at Hobbs Cafe @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 14, 2023, 14:22:50"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 72,
+        "y": 23,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\u2615\ud83c\udfb6",
+      "description": "hosting evening customers at Hobbs Cafe and checking Valentine's Day party music playlist and gift bags @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 123,
+        "y": 48,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udf7d\ufe0f\ud83c\udfe0",
+      "description": "having dinner at home @ the Ville:Dorm for Oak Hill College:kitchen:cooking area",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 28,
+        "y": 44,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83c\udfc3\u200d\u2642",
+      "description": "campus jogging while\u6784\u601d\u8bba\u6587\u6846\u67b6 @ the Ville:Johnson Park:park:park garden",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 18:13:40"
+  }
+}

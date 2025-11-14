@@ -1,0 +1,37 @@
+{
+  "persona": {
+    "Isabella Rodriguez": {
+      "environment": {
+        "x": 76,
+        "y": 35,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\u2615\u2668\ufe0f",
+      "description": "brewing coffee @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maria Lopez": {
+      "environment": {
+        "x": 128,
+        "y": 51,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83e\uddb7\ud83d\udebf",
+      "description": "brushing_teeth_and_showering @ the Ville:Dorm for Oak Hill College:woman's bathroom:shower",
+      "chat": null
+    },
+    "Klaus Mueller": {
+      "environment": {
+        "x": 112,
+        "y": 25,
+        "maze": "the_ville"
+      },
+      "pronunciatio": "\ud83d\udd2c\ud83d\udcda",
+      "description": "academic_research_or_attending_class @ the Ville:Oak Hill College:classroom:classroom student seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:11:00"
+  }
+}
